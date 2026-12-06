@@ -1,0 +1,7 @@
+FIPS State Code,FIPS County Code,County Name,State,CBSA Number,"One-Unit
+Limit","Two-Unit
+Limit","Three-Unit
+Limit","Four-Unit
+Limit"
+06,003,EXAMPLE COUNTY,CA,99999,"$855,400 ","$1,095,250 ","$1,323,900 ","$1,645,350 "
+06,001,COAST SAMPLE COUNTY,CA,99999,"$1,200,000 ","$1,536,250 ","$1,856,975 ","$2,307,775 "

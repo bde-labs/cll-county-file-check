@@ -1,0 +1,8 @@
+FIPS State Code,FIPS County Code,County Name,State,CBSA Number,"One-Unit
+Limit","Two-Unit
+Limit","Three-Unit
+Limit","Four-Unit
+Limit"
+06,001,EXAMPLE COUNTY,CA,99999,"$855,400 ","$1,095,250 ","$1,323,900 ","$1,645,350 "
+24,009,NORTH BAY SAMPLE COUNTY,MD,30500,"$1,283,100 ","$1,642,875 ","$1,985,850 ","$2,468,025 "
+24,037,SOUTH BAY SAMPLE COUNTY,MD,30500,"$855,400 ","$1,095,250 ","$1,323,900 ","$1,645,350 "

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cll-county-file-check"
+version = "0.1.0"
+description = "Check county conforming loan limit CSV files for shape and arithmetic errors."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["mortgage", "loan-limits", "csv", "validation"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License"]
+dependencies = []
+
+[project.scripts]
+cll-county-file-check = "cll_county_file_check.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/cll-county-file-check"
+Repository = "https://github.com/bde-labs/cll-county-file-check"
+Issues = "https://github.com/bde-labs/cll-county-file-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["cll_county_file_check*"]
